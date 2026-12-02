@@ -1,0 +1,13 @@
+peso = int(input("cuanto pesa su valija"))
+exeso = 0
+if peso < 23:
+    print("maleta aceptada")
+elif peso == 23:
+    print("al limite,pero aceptada")
+elif peso > 23:
+    exeso = peso-23
+    print("tiene que pagar 500 pesos por kilo exedido", exedente = exeso * 500)
+    print("pagas", exedente)
+    
+
+        
